@@ -1,0 +1,33 @@
+.git
+.gitignore
+.dockerignore
+README.md
+
+# Python caches and virtualenvs
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Environment and editor files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Logs and local runtime data
+*.log
+backend/uploads/
+backend/data/
+
+# Frontend and OS clutter
+node_modules/
+.DS_Store
+Thumbs.db
